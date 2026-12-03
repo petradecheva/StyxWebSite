@@ -1,3 +1,5 @@
+![Demo](./assets/demo.gif)
+
 # STYX Website
 simple energy drink website, that i made for a school assignment 
 >_the news section/buttons dont lead anywhere - its just for show :)_
